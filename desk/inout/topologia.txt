@@ -1,0 +1,11 @@
+# Topologia de ejemplo - Figura 1 (Practica 4, UdeA)
+NODO A
+NODO B
+NODO C
+NODO D
+ENLACE A B 4
+ENLACE A C 10
+ENLACE A D 5
+ENLACE B C 3
+ENLACE B D 1
+ENLACE C D 2

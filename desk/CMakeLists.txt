@@ -6,6 +6,12 @@ set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_executable(practica-4 main.cpp
+    enrutador.h enrutador.cpp
+    red.h red.cpp
+    enlace.h
+
+    radix.h
+    menu.h menu.cpp
 )
 
 target_compile_definitions(practica-4 PRIVATE
